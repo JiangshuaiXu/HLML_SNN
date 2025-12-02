@@ -1,0 +1,21 @@
+# cifar10_hlml.yaml
+dataset: cifar10
+seed: 42
+
+features_root: "././features/cifar10_{seed}"
+output_root: "././HLML_SNN/results/seed_{seed}"
+
+input_dim: 512
+hidden_dims: "1024"
+classes_per_task: 2
+num_tasks: 5
+num_timesteps: 4
+
+meta_lr: 0.00005
+hebbian_lr: 0.0001
+hebbian_decay: 0.9
+inner_steps: 3
+epochs_per_task: 100
+min_meta_lr: 0.00005
+
+gpu_id: 0
